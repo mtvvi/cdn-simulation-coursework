@@ -1,0 +1,15 @@
+{
+  "scenario_count": 27,
+  "runs": 540,
+  "repetitions": 20,
+  "paired_scenarios": 9,
+  "minute_rows": 5200,
+  "sample_requests_over_all_runs": 73089886,
+  "checks": [
+    "conservation of all request outcomes",
+    "origin calls = served + rejected",
+    "cache and queue limits",
+    "identical request trace for matched scenarios",
+    "minute totals and integrated queue consistency"
+  ]
+}
